@@ -21,7 +21,7 @@ export default function Hero() {
           <h1 className="text-6xl md:text-8xl font-bold mb-6">
             Hi, I'm{' '}
             <span className="text-gradient bg-gradient-to-r from-purple-400 via-pink-500 to-red-500 animate-gradient bg-300%">
-              Elleni
+              Eleni
             </span>
           </h1>
         </motion.div>
