@@ -1,0 +1,9 @@
+# Create .gitignore file with content
+@"
+node_modules/
+.next/
+.env
+.DS_Store
+*.log
+.vercel
+"@ | Out-File -FilePath .gitignore -Encoding utf8
