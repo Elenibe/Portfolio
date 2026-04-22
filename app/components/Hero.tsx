@@ -1,6 +1,6 @@
 'use client'
 import { motion } from 'framer-motion'
-import { FiArrowDown, FiGithub, FiLinkedin, FiTwitter } from 'react-icons/fi'
+import { FiArrowDown, FiGithub, FiLinkedin, FiMail } from 'react-icons/fi'
 
 export default function Hero() {
   return (
@@ -52,14 +52,30 @@ export default function Hero() {
           </a>
           
           <div className="flex gap-4">
-            <a href="#" className="p-3 bg-white/10 backdrop-blur-sm rounded-full hover:bg-purple-600 transition-all duration-300 hover:scale-110">
+            {/* GitHub - Active Link */}
+            <a 
+              href="https://github.com/Elenibe/" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="p-3 bg-white/10 backdrop-blur-sm rounded-full hover:bg-purple-600 transition-all duration-300 hover:scale-110"
+            >
               <FiGithub size={20} />
             </a>
-            <a href="#" className="p-3 bg-white/10 backdrop-blur-sm rounded-full hover:bg-purple-600 transition-all duration-300 hover:scale-110">
+            {/* LinkedIn - Active Link */}
+            <a 
+              href="https://www.linkedin.com/in/eleni-bekele-aa7a8a33a" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="p-3 bg-white/10 backdrop-blur-sm rounded-full hover:bg-purple-600 transition-all duration-300 hover:scale-110"
+            >
               <FiLinkedin size={20} />
             </a>
-            <a href="#" className="p-3 bg-white/10 backdrop-blur-sm rounded-full hover:bg-purple-600 transition-all duration-300 hover:scale-110">
-              <FiTwitter size={20} />
+            {/* Email - Active Link */}
+            <a 
+              href="mailto:elenibekele0@gmail.com"
+              className="p-3 bg-white/10 backdrop-blur-sm rounded-full hover:bg-purple-600 transition-all duration-300 hover:scale-110"
+            >
+              <FiMail size={20} />
             </a>
           </div>
         </motion.div>

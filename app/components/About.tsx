@@ -32,8 +32,8 @@ export default function About() {
               <div className="relative bg-gray-900 rounded-2xl p-8">
                 <p className="text-gray-300 leading-relaxed mb-6">
                   I'm a passionate developer with a keen eye for design and a love for creating 
-                  seamless digital experiences. My journey in web development started 5 years ago, 
-                  and I've since had the privilege of working with amazing clients worldwide.
+                  seamless digital experiences. My journey in web development started 1 year ago, 
+                  and I've since had the privilege of working with amazing clients.
                 </p>
                 <p className="text-gray-300 leading-relaxed">
                   I believe in writing clean, maintainable code and building applications that 
@@ -52,13 +52,13 @@ export default function About() {
             <div className="grid grid-cols-2 gap-4 mb-8">
               <div className="text-center p-4 bg-gray-800/50 rounded-xl backdrop-blur-sm">
                 <FiCode className="text-3xl text-purple-400 mx-auto mb-2" />
-                <div className="text-2xl font-bold">10+</div>
+                <div className="text-2xl font-bold">4</div>
                 <div className="text-sm text-gray-400">Projects Completed</div>
               </div>
               <div className="text-center p-4 bg-gray-800/50 rounded-xl backdrop-blur-sm">
                 <FiGlobe className="text-3xl text-pink-400 mx-auto mb-2" />
-                <div className="text-2xl font-bold">5+</div>
-                <div className="text-sm text-gray-400">Happy Clients</div>
+                <div className="text-2xl font-bold">1</div>
+                <div className="text-sm text-gray-400">Year Experience</div>
               </div>
             </div>
 

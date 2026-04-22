@@ -48,3 +48,21 @@
   background: linear-gradient(to bottom, #9333ea, #db2777);
   border-radius: 5px;
 }
+
+/* Hide default cursor on desktop */
+@media (min-width: 768px) {
+  * {
+    cursor: none;
+  }
+  
+  a, button, [role="button"] {
+    cursor: none;
+  }
+}
+
+/* Show cursor on mobile (touch devices) */
+@media (max-width: 767px) {
+  * {
+    cursor: auto;
+  }
+}
