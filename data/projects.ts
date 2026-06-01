@@ -35,6 +35,30 @@ export const projects: Project[] = [
     challenge: 'Implementing real-time tracking and managing concurrent ride requests efficiently',
     solution: 'Used Socket.io for real-time updates and implemented a queue system for ride allocation'
   },
+    {
+    id: '4',
+    title: 'MultiVendor Telegram Commerce Platform',
+    description: 'Complete e-commerce ecosystem with Telegram bot integration, multi-vendor support, and bilingual interface',
+    fullDescription: 'Innovative multi-vendor platform where customers order via Telegram bots. Vendors get custom bot links after admin approval, featuring built-in messaging and bilingual support.',
+    category: 'E-commerce',
+    image: '/images/telegram-commerce.jpg',
+    technologies: ['Node.js', 'Telegraf.js', 'PostgreSQL', 'Redis', 'AWS S3', 'Socket.io'],
+    liveUrl: 'https://order-system-omega.vercel.app/',
+    githubUrl: '#',
+    features: [
+      'Vendor registration with admin approval workflow',
+      'Custom Telegram bot generation for each vendor',
+      'Customer-vendor messaging system',
+      'Multi-language support (Amharic & English)',
+      'Order placement via Telegram bot interface',
+      'Real-time order notifications',
+      'Payment integration',
+      'Vendor analytics dashboard',
+      'Customer order history'
+    ],
+    challenge: 'Managing multiple Telegram bots and maintaining real-time conversations across vendors',
+    solution: 'Built a centralized webhook system that routes messages to appropriate vendor bots with Redis-based session management'
+  },
   {
     id: '2',
     title: 'OrgHierarchy - Organization Management System',
@@ -78,29 +102,5 @@ export const projects: Project[] = [
     ],
     challenge: 'Handling millions of redirects efficiently while tracking analytics in real-time',
     solution: 'Used Cloudflare Workers at edge for sub-millisecond redirects and Redis for real-time analytics aggregation'
-  },
-  {
-    id: '4',
-    title: 'MultiVendor Telegram Commerce Platform',
-    description: 'Complete e-commerce ecosystem with Telegram bot integration, multi-vendor support, and bilingual interface',
-    fullDescription: 'Innovative multi-vendor platform where customers order via Telegram bots. Vendors get custom bot links after admin approval, featuring built-in messaging and bilingual support.',
-    category: 'E-commerce',
-    image: '/images/telegram-commerce.jpg',
-    technologies: ['Node.js', 'Telegraf.js', 'PostgreSQL', 'Redis', 'AWS S3', 'Socket.io'],
-    liveUrl: '#',
-    githubUrl: '#',
-    features: [
-      'Vendor registration with admin approval workflow',
-      'Custom Telegram bot generation for each vendor',
-      'Customer-vendor messaging system',
-      'Multi-language support (Amharic & English)',
-      'Order placement via Telegram bot interface',
-      'Real-time order notifications',
-      'Payment integration',
-      'Vendor analytics dashboard',
-      'Customer order history'
-    ],
-    challenge: 'Managing multiple Telegram bots and maintaining real-time conversations across vendors',
-    solution: 'Built a centralized webhook system that routes messages to appropriate vendor bots with Redis-based session management'
   }
 ]
